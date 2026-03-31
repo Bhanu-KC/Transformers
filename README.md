@@ -1,4 +1,4 @@
-# Option 1: Coding with Transformers (spaCy Transformers)
+# Coding with Transformers (spaCy Transformers)
 
 This project demonstrates three NLP tasks using transformer-based models:
 
