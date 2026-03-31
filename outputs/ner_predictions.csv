@@ -1,0 +1,148 @@
+sample_id,entity_text,entity_label,start_char,end_char
+1,T N,ORG,10,13
+1,Turner,ORG,65,71
+1,Newall,ORG,74,80
+1,Federal Mogul,ORG,147,160
+2,Second,ORDINAL,16,22
+2,Human Spaceflight,WORK_OF_ART,57,74
+2,SPACE.com,ORG,87,96
+2,TORONTO,GPE,99,106
+2,Canada,GPE,108,114
+2,#36;10 million,MONEY,165,179
+3,Ky.,GPE,0,3
+3,the University of Louisville,ORG,98,126
+4,AP,ORG,42,44
+4,AP,ORG,46,48
+4,Mike Fitzpatrick,PERSON,73,89
+4,the day,DATE,191,198
+5,Calif.,GPE,0,6
+5,Southern California's,LOC,49,70
+5,Friday,DATE,135,141
+5,first,ORDINAL,165,170
+6,British,NORP,20,27
+6,The British,ORG,64,75
+6,Department for Education and Skills,ORG,76,111
+6,DfES,ORG,113,117
+6,British,NORP,233,240
+6,EMI,ORG,312,315
+6,EMI,ORG,360,363
+6,DfES,ORG,594,598
+7,the War on Terrorism,EVENT,8,28
+7,70 percent,PERCENT,121,131
+7,2004,DATE,155,159
+7,six-month\virus,DATE,176,191
+7,Wednesday,DATE,210,219
+7,Sophos,ORG,241,247
+7,18-year-old,DATE,256,267
+7,Jaschan,PERSON,268,275
+7,Germany,GPE,302,309
+7,May,DATE,313,316
+7,Sasser,PRODUCT,384,390
+7,Microsoft,ORG,419,428
+7,Microsoft,ORG,443,452
+7,the five months,DATE,516,531
+7,Jaschan,PERSON,542,549
+7,at least 25,CARDINAL,572,583
+7,Netsky,PRODUCT,596,602
+7,one,CARDINAL,607,610
+7,Sophos,ORG,703,709
+8,one,CARDINAL,190,193
+9,Wiltshire Police,ORG,33,49
+10,"36,000",CARDINAL,21,27
+10,its first two years,DATE,37,56
+10,UK,GPE,62,64
+10,"36,000",CARDINAL,108,114
+10,171,CARDINAL,132,135
+10,65m.,CARDINAL,169,173
+11,LOS ANGELES,GPE,49,60
+11,Reuters,ORG,62,69
+11,Texas Instruments Inc.,ORG,116,138
+11,lt;TXN.N&gt,ORG,140,151
+11,STMicroelectronics  &,ORG,154,175
+11,lt;STM.PA&gt,ORG,175,187
+11,Broadcom Corp. &lt;BRCM.O&gt,ORG,193,221
+11,Thursday,DATE,227,235
+11,up to 10,CARDINAL,295,303
+12,Apple,ORG,0,5
+12,LOS ANGELES,GPE,48,59
+12,Reuters,ORG,61,68
+12,Apple Computer Inc.&lt;AAPL.O&gt,ORG,72,104
+12,Tuesday,DATE,110,117
+12,Final Cut,PRODUCT,281,290
+12,Pro,PRODUCT,292,295
+13,Dutch,NORP,0,5
+13,Apple,ORG,21,26
+13,AMSTERDAM,GPE,53,62
+13,Reuters,ORG,64,71
+13,Free Record Shop,ORG,75,91
+13,Dutch,NORP,95,100
+13,Apple Computer Inc.,ORG,127,146
+13,Tuesday,DATE,160,167
+13,Europe,LOC,214,220
+14,Australia,GPE,22,31
+14,100km,QUANTITY,40,45
+14,Melbourne,GPE,91,100
+14,Australia,GPE,102,111
+17,Ganymede,LOC,20,28
+17,Jupiter,LOC,142,149
+17,Ganymede,LOC,166,174
+17,Ganymede,LOC,236,244
+17,billions of years,DATE,261,278
+18,Mars Express,PRODUCT,33,45
+18,European Space Agency,ORG,46,67
+18,ESAs Mars Express,PRODUCT,71,88
+18,one,CARDINAL,115,118
+18,NASA,ORG,122,126
+18,first,ORDINAL,149,154
+18,Mars,LOC,270,274
+19,One,CARDINAL,48,51
+19,Western Australia,LOC,101,118
+19,Oxford,ORG,219,225
+19,Nicola McLoughlin,PERSON,238,255
+20,HP,ORG,24,26
+20,a year ago,DATE,81,91
+21,IBM,ORG,0,3
+21,the end of the year,DATE,37,56
+21,1991,DATE,120,124
+23,IBM,ORG,0,3
+24,Google,ORG,38,44
+24,Google,ORG,49,55
+24,just five,CARDINAL,220,229
+24,28,CARDINAL,259,261
+25,Charles Schwab,ORG,29,43
+25,MICHAEL LIEDTKE,PERSON,47,62
+25,SAN FRANCISCO,GPE,67,80
+25,Charles Schwab Corp.,ORG,158,178
+25,SCH,ORG,180,183
+25,decades,DATE,254,261
+27,Giddy Phelps,PERSON,0,12
+27,First,ORDINAL,30,35
+27,Michael Phelps,PERSON,41,55
+27,400,CARDINAL,82,85
+27,4 minutes 8.26 seconds,TIME,140,162
+28,Law,PERSON,27,30
+28,FOXBOROUGH,GPE,38,48
+28,Ty Law,PERSON,168,174
+28,Deion Sanders,PERSON,368,381
+29,Shoppach,PERSON,0,8
+29,the weeks,DATE,57,66
+29,Jason Varitek,PERSON,83,96
+29,the Red Sox,ORG,117,128
+29,Kelly Shoppach,PERSON,159,173
+29,Sox,ORG,241,244
+29,Triple A Pawtucket,ORG,281,299
+29,Shoppach,PERSON,305,313
+30,Ortiz,PERSON,7,12
+30,Sox,ORG,24,27
+30,David Ortiz,PERSON,60,71
+30,a good night's,TIME,84,98
+30,Ortiz,PERSON,105,110
+30,the night before last,TIME,117,138
+30,D'Angelo,PERSON,158,166
+30,barely 1 month old,DATE,175,193
+30,the Red Sox',ORG,223,235
+30,Family Day,EVENT,236,246
+30,Fenway Park,FAC,250,261
+30,yesterday,DATE,262,271
+30,morning,TIME,272,279
+30,Ortiz,PERSON,316,321
