@@ -69,3 +69,10 @@ It also prints quick sample metrics (accuracy and extracted entity counts).
 
 - First run may take longer because datasets and models are downloaded.
 - You can reduce or increase sample sizes in the script for faster/slower runs.
+
+ ## Team Memebers
+ - Bhanu Praakash KC
+ - Rajjupriya Singh
+ - Bistrt Pandey
+ - Bibisha Adhikari
+
